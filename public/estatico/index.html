@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Patas &amp; Amigos — Adoção de Pets em São Paulo</title>
+<meta name="description" content="Conheça cães, gatos e coelhos disponíveis para adoção, as instituições parceiras, o mapa e a distância até você." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">🐾 Patas &amp; Amigos</a>
+    <nav class="nav-links">
+      <a href="#pets">Pets</a>
+      <a href="#instituicoes">Instituições</a>
+      <a href="#mapa">Mapa</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" id="nav-site" target="_blank" rel="noopener">Site oficial</a>
+      <a class="btn btn-primary" id="nav-whats" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="pill">Adoção responsável • São Paulo</span>
+        <h1>Um amigo de patas esperando por você</h1>
+        <p>Veja o tipo do animal, características, cor, idade, peso, tamanho e gênero — e descubra em qual instituição ele está e a que distância fica de você.</p>
+        <div class="hero-btns">
+          <button class="btn btn-primary" id="btn-location">Usar minha localização</button>
+          <a class="btn btn-outline" href="#pets">Ver pets disponíveis</a>
+        </div>
+        <p class="loc-status" id="loc-status">Ative a localização para calcular a distância até cada instituição.</p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/hero-pets.jpg" alt="Cachorro golden retriever e gato juntos" />
+      </div>
+    </div>
+  </section>
+
+  <section id="pets" class="section">
+    <div class="container">
+      <h2>Pets disponíveis</h2>
+      <p class="section-sub">Filtre por tipo de animal e veja todas as características.</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="pets-grid"></div>
+    </div>
+  </section>
+
+  <section id="instituicoes" class="section section-alt">
+    <div class="container">
+      <h2>Instituições parceiras</h2>
+      <p class="section-sub">Nome, descrição, características, localização e distância até você.</p>
+      <div class="grid grid-3" id="inst-grid"></div>
+    </div>
+  </section>
+
+  <section id="mapa" class="section">
+    <div class="container">
+      <h2>Onde ficam as instituições</h2>
+      <p class="section-sub">Selecione uma instituição para ver no mapa.</p>
+      <div class="map-tabs" id="map-tabs"></div>
+      <div class="map-wrap">
+        <iframe id="map-frame" title="Mapa da instituição" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p class="map-caption" id="map-caption"></p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>Pronto para adotar?</h2>
+      <p>Fale com a equipe pelo WhatsApp ou acesse o site oficial para preencher o formulário de adoção.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" id="cta-whats" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-outline" id="cta-site" target="_blank" rel="noopener">Acessar site oficial</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>🐾 Patas &amp; Amigos</strong>
+      <p>Adoção responsável, castração e acompanhamento pós-adoção.</p>
+    </div>
+    <p class="copy">© <span id="year"></span> Patas &amp; Amigos. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
