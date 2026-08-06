@@ -34,7 +34,7 @@ const filters = ["Todos", "Cachorro", "Gato", "Coelho"] as const;
 function Index() {
   const { coords, status, request } = useUserLocation();
   const [filter, setFilter] = useState<(typeof filters)[number]>("Todos");
-  const [selectedInst, setSelectedInst] = useState(institutions[0].id);
+  const [selectedInst, setSelectedInst] = useState(institutions[0]!.id);
 
   const visiblePets = useMemo(
     () => (filter === "Todos" ? pets : pets.filter((p) => p.species === filter)),
