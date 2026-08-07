@@ -11,7 +11,7 @@ import pet9 from "@/assets/pet-9.jpg";
 export const CONTACT = {
   brand: "Patas & Amigos",
   site: "https://www.patasamigos.org.br",
-  whatsapp: "5511999998888",
+  whatsapp: "XXXXXX",
   whatsappMessage: "Olá! Vi a página de adoção e gostaria de saber mais sobre um dos animais.",
 };
 
@@ -43,7 +43,7 @@ export const institutions: Institution[] = [
     city: "São Paulo, SP",
     lat: -23.5629,
     lng: -46.6919,
-    phone: "+55 11 99999-8888",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/lar-feliz",
   },
   {
@@ -56,7 +56,7 @@ export const institutions: Institution[] = [
     city: "São Paulo, SP",
     lat: -23.5779,
     lng: -46.6874,
-    phone: "+55 11 98888-7777",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/patinhas-carentes",
   },
   {
@@ -69,7 +69,7 @@ export const institutions: Institution[] = [
     city: "São Paulo, SP",
     lat: -23.5942,
     lng: -46.6376,
-    phone: "+55 11 97777-6666",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/casa-dos-bichos",
   },
 ];
