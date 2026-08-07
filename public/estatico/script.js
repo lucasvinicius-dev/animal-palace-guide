@@ -2,7 +2,7 @@
 const CONTACT = {
   brand: "Patas & Amigos",
   site: "https://www.patasamigos.org.br",
-  whatsapp: "5511999998888",
+  whatsapp: "XXXXXX",
   whatsappMessage: "Olá! Vi a página de adoção e gostaria de saber mais sobre um dos animais.",
 };
 
@@ -18,7 +18,7 @@ const institutions = [
     address: "Rua das Acácias, 210 — Pinheiros",
     city: "São Paulo, SP",
     lat: -23.5629, lng: -46.6919,
-    phone: "+55 11 99999-8888",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/lar-feliz",
   },
   {
@@ -29,7 +29,7 @@ const institutions = [
     address: "Av. Brigadeiro Faria Lima, 1500 — Itaim",
     city: "São Paulo, SP",
     lat: -23.5779, lng: -46.6874,
-    phone: "+55 11 98888-7777",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/patinhas-carentes",
   },
   {
@@ -40,7 +40,7 @@ const institutions = [
     address: "Rua Domingos de Morais, 980 — Vila Mariana",
     city: "São Paulo, SP",
     lat: -23.5942, lng: -46.6376,
-    phone: "+55 11 97777-6666",
+    phone: "XXXXXX",
     site: "https://www.patasamigos.org.br/casa-dos-bichos",
   },
 ];
