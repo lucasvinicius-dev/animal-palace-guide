@@ -52,6 +52,9 @@ const pets = [
   { id:"bento", name:"Bento", species:"Cachorro", breed:"Beagle", color:"Tricolor", age:"4 anos", weight:"12 kg", size:"Médio", gender:"Macho", traits:["Farejador","Energético","Convive com outros cães"], image:"assets/pet-4.jpg", institutionId:"patinhas-carentes" },
   { id:"luna", name:"Luna", species:"Cachorro", breed:"SRD", color:"Preto com peito branco", age:"6 anos", weight:"18 kg", size:"Grande", gender:"Fêmea", traits:["Protetora","Tranquila em apartamento","Vermifugada"], image:"assets/pet-5.jpg", institutionId:"patinhas-carentes" },
   { id:"pipoca", name:"Pipoca", species:"Coelho", breed:"Mini Lop", color:"Branco", age:"10 meses", weight:"1,4 kg", size:"Pequeno", gender:"Macho", traits:["Dócil no colo","Come feno e ração","Ambiente interno"], image:"assets/pet-6.jpg", institutionId:"casa-dos-bichos" },
+  { id:"zeca", name:"Zeca", species:"Papagaio", breed:"Papagaio-verdadeiro", color:"Verde com detalhes amarelos", age:"5 anos", weight:"0,4 kg", size:"Pequeno", gender:"Macho", traits:["Fala algumas palavras","Sociável","Precisa de gaiola ampla"], image:"assets/pet-7.jpg", institutionId:"casa-dos-bichos" },
+  { id:"canela", name:"Canela", species:"Passarinho", breed:"Canário-belga", color:"Amarelo", age:"1 ano", weight:"0,02 kg", size:"Pequeno", gender:"Fêmea", traits:["Canto alegre","Convive em dupla","Ambiente interno"], image:"assets/pet-8.jpg", institutionId:"lar-feliz" },
+  { id:"tato", name:"Tato", species:"Tartaruga", breed:"Tigre d'água", color:"Verde e amarelo", age:"7 anos", weight:"1,1 kg", size:"Pequeno", gender:"Macho", traits:["Muito tranquilo","Precisa de aquaterrário","Baixa manutenção"], image:"assets/pet-9.jpg", institutionId:"patinhas-carentes" },
 ];
 
 const institutionById = (id) => institutions.find((i) => i.id === id);
@@ -95,7 +98,7 @@ document.getElementById("btn-location").addEventListener("click", () => {
 });
 
 /* ---------- Pets ---------- */
-const speciesList = ["Todos", "Cachorro", "Gato", "Coelho"];
+const speciesList = ["Todos", "Cachorro", "Gato", "Coelho", "Papagaio", "Passarinho", "Tartaruga"];
 let activeSpecies = "Todos";
 const filtersEl = document.getElementById("filters");
 const gridEl = document.getElementById("pets-grid");

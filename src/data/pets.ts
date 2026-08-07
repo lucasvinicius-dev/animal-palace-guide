@@ -4,6 +4,9 @@ import pet3 from "@/assets/pet-3.jpg";
 import pet4 from "@/assets/pet-4.jpg";
 import pet5 from "@/assets/pet-5.jpg";
 import pet6 from "@/assets/pet-6.jpg";
+import pet7 from "@/assets/pet-7.jpg";
+import pet8 from "@/assets/pet-8.jpg";
+import pet9 from "@/assets/pet-9.jpg";
 
 export const CONTACT = {
   brand: "Patas & Amigos",
@@ -74,7 +77,7 @@ export const institutions: Institution[] = [
 export type Pet = {
   id: string;
   name: string;
-  species: "Gato" | "Cachorro" | "Coelho";
+  species: "Gato" | "Cachorro" | "Coelho" | "Papagaio" | "Passarinho" | "Tartaruga";
   breed: string;
   color: string;
   age: string;
@@ -170,6 +173,48 @@ export const pets: Pet[] = [
     traits: ["Dócil no colo", "Come feno e ração", "Ambiente interno"],
     image: pet6,
     institutionId: "casa-dos-bichos",
+  },
+  {
+    id: "zeca",
+    name: "Zeca",
+    species: "Papagaio",
+    breed: "Papagaio-verdadeiro",
+    color: "Verde com detalhes amarelos",
+    age: "5 anos",
+    weight: "0,4 kg",
+    size: "Pequeno",
+    gender: "Macho",
+    traits: ["Fala algumas palavras", "Sociável", "Precisa de gaiola ampla"],
+    image: pet7,
+    institutionId: "casa-dos-bichos",
+  },
+  {
+    id: "canela",
+    name: "Canela",
+    species: "Passarinho",
+    breed: "Canário-belga",
+    color: "Amarelo",
+    age: "1 ano",
+    weight: "0,02 kg",
+    size: "Pequeno",
+    gender: "Fêmea",
+    traits: ["Canto alegre", "Convive em dupla", "Ambiente interno"],
+    image: pet8,
+    institutionId: "lar-feliz",
+  },
+  {
+    id: "tato",
+    name: "Tato",
+    species: "Tartaruga",
+    breed: "Tigre d'água",
+    color: "Verde e amarelo",
+    age: "7 anos",
+    weight: "1,1 kg",
+    size: "Pequeno",
+    gender: "Macho",
+    traits: ["Muito tranquilo", "Precisa de aquaterrário", "Baixa manutenção"],
+    image: pet9,
+    institutionId: "patinhas-carentes",
   },
 ];
 
