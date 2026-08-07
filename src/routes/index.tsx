@@ -29,7 +29,15 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const filters = ["Todos", "Cachorro", "Gato", "Coelho"] as const;
+const filters = [
+  "Todos",
+  "Cachorro",
+  "Gato",
+  "Coelho",
+  "Papagaio",
+  "Passarinho",
+  "Tartaruga",
+] as const;
 
 function Index() {
   const { coords, status, request } = useUserLocation();
